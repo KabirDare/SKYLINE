@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKYLINE — Rooftop Lounge &amp; Bar | Experience The City Above All</title>
+<meta name="description" content="SKYLINE is an ultra-premium rooftop lounge and bar — signature cocktails, live music and skyline dining above the city. Reserve your table tonight.">
+<meta name="keywords" content="rooftop bar, luxury lounge, signature cocktails, fine dining, live music, rooftop restaurant">
+<meta name="author" content="SKYLINE Rooftop Lounge & Bar">
+<link rel="canonical" href="https://skyline-lounge.example.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="restaurant.restaurant">
+<meta property="og:title" content="SKYLINE — Experience The City Above All">
+<meta property="og:description" content="Signature cocktails, live music and luxury dining on the city's highest rooftop.">
+<meta property="og:image" content="https://picsum.photos/seed/skyline-og/1200/630">
+<meta property="og:url" content="https://skyline-lounge.example.com/">
+<meta property="og:site_name" content="SKYLINE">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SKYLINE — Experience The City Above All">
+<meta name="twitter:description" content="Signature cocktails, live music and luxury dining on the city's highest rooftop.">
+<meta name="twitter:image" content="https://picsum.photos/seed/skyline-og/1200/630">
+
+<!-- Structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "SKYLINE Rooftop Lounge & Bar",
+  "servesCuisine": ["Cocktail Bar", "Fine Dining", "International"],
+  "priceRange": "$$$$",
+  "image": "https://picsum.photos/seed/skyline-og/1200/630",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1 Horizon Tower, Level 42",
+    "addressLocality": "Metropolis"
+  },
+  "telephone": "+1-555-0142",
+  "openingHours": "Tu-Su 17:00-01:00"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90' fill='%23D4AF37'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Preloader -->
+<div class="preloader" id="preloader">
+  <div class="preloader-mark">SKY<em>LINE</em></div>
+  <div class="preloader-bar"></div>
+</div>
+
+<!-- Scroll progress spire -->
+<div class="spire" aria-hidden="true">
+  <svg viewBox="0 0 34 320">
+    <path class="spire-track" d="M17 4 L17 300" />
+    <path class="spire-fill" id="spireFill" d="M17 4 L17 300" pathLength="300" />
+    <circle class="spire-dot" id="spireDot" cx="17" cy="4" r="4"/>
+  </svg>
+</div>
+
+<!-- Navigation -->
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">SKY<em>LINE</em><span class="logo-sub">Rooftop Est. 42F</span></a>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#events">Events</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reservations">Reservations</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#reservations" class="btn btn-ghost magnetic">Reserve</a>
+      <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile panel -->
+<div class="mobile-panel" id="mobilePanel">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#menu">Menu</a>
+  <a href="#events">Events</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#reservations">Reservations</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div class="hero-canvas-wrap">
+    <canvas id="heroCanvas"></canvas>
+  </div>
+  <div class="hero-vignette"></div>
+  <div class="hero-spotlight" id="heroSpotlight"></div>
+
+  <div class="hero-content">
+    <div class="hero-kicker"><span class="dot"></span> Metropolis' Highest Address — Level 42</div>
+    <h1 class="hero-title">
+      <span class="line"><span style="--d:.05s">Experience</span></span>
+      <span class="line"><span style="--d:.2s">The City</span></span>
+      <span class="line"><span style="--d:.35s">Above All</span></span>
+    </h1>
+    <div class="hero-foot">
+      <p class="hero-sub"><b>Signature Cocktails</b> · <b>Live Music</b> · <b>Luxury Dining</b> — an atmosphere built four hundred feet above the ordinary.</p>
+      <div class="hero-actions">
+        <a href="#reservations" class="btn btn-gold magnetic">Reserve Table</a>
+        <a href="#menu" class="btn btn-ghost magnetic">Explore Menu</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue"><span>Scroll</span><span class="scroll-cue-line"></span></div>
+</header>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container about">
+    <div class="reveal">
+      <div class="about-media">
+        <div class="about-media-frame" aria-hidden="true"></div>
+        <img src="https://picsum.photos/seed/skyline-lounge-interior/900/1100" alt="SKYLINE rooftop lounge interior at dusk, gold-lit bar and city view" loading="lazy" width="900" height="1100">
+        <span class="about-media-badge">Since 2011</span>
+      </div>
+    </div>
+    <div class="about-copy reveal">
+      <span class="eyebrow">Our Story</span>
+      <p class="about-lede">Forty-two floors above the noise, SKYLINE was built for people who believe a drink is <em>an occasion</em>, not a habit.</p>
+      <p class="about-body">What began as a single glass box on a service roof is now the city's most photographed address after dark — a room of brushed brass, low light and unbroken skyline, where our bar team pours nothing that hasn't earned its place on the menu. We keep the list short, the ice clear, and the view exactly the way we found it: uninterrupted.</p>
+      <div class="stat-grid">
+        <div class="stat"><span class="stat-num" data-count="15">0</span><span class="stat-label">Years Running</span></div>
+        <div class="stat"><span class="stat-num" data-count="250">0</span><span class="stat-label">Signature Cocktails</span></div>
+        <div class="stat"><span class="stat-num" data-count="12">0</span><span class="stat-label">Industry Awards</span></div>
+        <div class="stat"><span class="stat-num" data-count="420">0</span><span class="stat-label">Feet Above Street</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNATURE COCKTAILS -->
+<section class="section section-bg-raised" id="menu">
+  <div class="container">
+    <div class="section-head section-head--split reveal">
+      <div>
+        <span class="eyebrow">The Bar Program</span>
+        <h2 class="section-title">Signature <em>Cocktails</em></h2>
+      </div>
+      <p class="section-sub">Eight originals, rotated seasonally, built table-side by our resident mixologists.</p>
+    </div>
+
+    <div class="cocktail-rail reveal-stagger">
+      <article class="cocktail-card" style="--i:0">
+        <div class="cocktail-media">
+          <span class="cocktail-price">₹1,450</span>
+          <img src="https://picsum.photos/seed/skyline-cocktail-ember/500/540" alt="Ember Old Fashioned cocktail with smoked orange peel" loading="lazy" width="500" height="540"><div class="cocktail-shimmer" aria-hidden="true"></div>
+        </div>
+        <h3 class="cocktail-name">Ember &amp; Oak</h3>
+        <p class="cocktail-desc">Bourbon, smoked demerara, orange oil, a single coal-charred cube.</p>
+        <div class="cocktail-tags"><span>Smoked</span><span>Signature</span></div>
+      </article>
+      <article class="cocktail-card" style="--i:1">
+        <div class="cocktail-media">
+          <span class="cocktail-price">₹1,300</span>
+          <img src="https://picsum.photos/seed/skyline-cocktail-violet/500/540" alt="Violet Skyline gin cocktail with butterfly pea garnish" loading="lazy" width="500" height="540"><div class="cocktail-shimmer" aria-hidden="true"></div>
+        </div>
+        <h3 class="cocktail-name">Violet Skyline</h3>
+        <p class="cocktail-desc">Gin, butterfly pea, yuzu, elderflower mist, edible gold leaf.</p>
+        <div class="cocktail-tags"><span>Floral</span><span>Best Seller</span></div>
+      </article>
+      <article class="cocktail-card" style="--i:2">
+        <div class="cocktail-media">
+          <span class="cocktail-price">₹1,600</span>
+          <img src="https://picsum.photos/seed/skyline-cocktail-noir/500/540" alt="Noir 42 dark rum cocktail in coupe glass" loading="lazy" width="500" height="540"><div class="cocktail-shimmer" aria-hidden="true"></div>
+        </div>
+        <h3 class="cocktail-name">Noir 42</h3>
+        <p class="cocktail-desc">Aged rum, activated charcoal, espresso tincture, cacao bitters.</p>
+        <div class="cocktail-tags"><span>Bold</span><span>Late Night</span></div>
+      </article>
+      <article class="cocktail-card" style="--i:3">
+        <div class="cocktail-media">
+          <span class="cocktail-price">₹1,250</span>
+          <img src="https://picsum.photos/seed/skyline-cocktail-citrus/500/540" alt="Citrus Reverie mezcal cocktail with grapefruit twist" loading="lazy" width="500" height="540"><div class="cocktail-shimmer" aria-hidden="true"></div>
+        </div>
+        <h3 class="cocktail-name">Citrus Reverie</h3>
+        <p class="cocktail-desc">Mezcal, blood orange, chili tincture, smoked salt rim.</p>
+        <div class="cocktail-tags"><span>Smoky</span><span>Spiced</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CHEF'S SPECIALS -->
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">From The Pass</span>
+      <h2 class="section-title">Chef's <em>Specials</em></h2>
+      <p class="section-sub">A short, deliberate menu — plated to be seen before they're eaten.</p>
+    </div>
+
+    <div class="special reveal">
+      <div class="special-media"><img src="https://picsum.photos/seed/skyline-dish-tomahawk/900/720" alt="Dry-aged tomahawk steak plated with charred herbs" loading="lazy" width="900" height="720"></div>
+      <div class="special-copy">
+        <span class="special-index">01 — Signature</span>
+        <h3 class="special-title">Dry-Aged <em>Tomahawk</em></h3>
+        <p class="special-desc">45-day dry-aged beef, bone-in, finished tableside over binchotan coals with a smoked bone marrow butter.</p>
+        <div class="special-meta"><span>1.1kg</span><span>Serves 2</span><span>₹6,900</span></div>
+      </div>
+    </div>
+
+    <div class="special reveal">
+      <div class="special-media"><img src="https://picsum.photos/seed/skyline-dish-lobster/900/720" alt="Charred lobster tail with saffron butter and micro herbs" loading="lazy" width="900" height="720"></div>
+      <div class="special-copy">
+        <span class="special-index">02 — Coastal</span>
+        <h3 class="special-title">Charred <em>Lobster</em></h3>
+        <p class="special-desc">Live lobster split and grilled, saffron beurre blanc, brown butter breadcrumb, sea grapes.</p>
+        <div class="special-meta"><span>350g</span><span>Serves 1</span><span>₹3,400</span></div>
+      </div>
+    </div>
+
+    <div class="special reveal">
+      <div class="special-media"><img src="https://picsum.photos/seed/skyline-dish-truffle/900/720" alt="Truffle risotto finished tableside with shaved black truffle" loading="lazy" width="900" height="720"></div>
+      <div class="special-copy">
+        <span class="special-index">03 — Signature</span>
+        <h3 class="special-title">Midnight <em>Truffle Risotto</em></h3>
+        <p class="special-desc">Carnaroli rice, aged parmesan, black truffle shaved tableside, 24-karat gold dust.</p>
+        <div class="special-meta"><span>Vegetarian</span><span>Serves 1</span><span>₹2,600</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIVE ENTERTAINMENT -->
+<section class="section section-bg-raised" id="events">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">This Week On The Roof</span>
+      <h2 class="section-title">Live <em>Entertainment</em></h2>
+      <p class="section-sub">A different mood every night — book ahead, the room fills fast on weekends.</p>
+    </div>
+
+    <div class="timeline reveal-stagger">
+      <div class="timeline-item" style="--i:0">
+        <span class="timeline-day">Thursday</span>
+        <div class="timeline-body"><h3>Live Jazz Sessions</h3><p>A four-piece house band plays low, late jazz over the skyline from dusk.</p></div>
+        <span class="timeline-time">8:00 PM — 11:00 PM</span>
+      </div>
+      <div class="timeline-item" style="--i:1">
+        <span class="timeline-day">Friday</span>
+        <div class="timeline-body"><h3>DJ Nights</h3><p>Resident and guest DJs move the room from lounge to late-night energy.</p></div>
+        <span class="timeline-time">10:00 PM — 1:00 AM</span>
+      </div>
+      <div class="timeline-item" style="--i:2">
+        <span class="timeline-day">Saturday</span>
+        <div class="timeline-body"><h3>Weekend Rooftop Party</h3><p>Our biggest night — full bar team, guest performers, no seating after 11.</p></div>
+        <span class="timeline-time">9:00 PM — 2:00 AM</span>
+      </div>
+      <div class="timeline-item" style="--i:3">
+        <span class="timeline-day">Sunday</span>
+        <div class="timeline-body"><h3>Wine Tasting</h3><p>A curated six-glass tasting led by our sommelier, paired with small plates.</p></div>
+        <span class="timeline-time">6:00 PM — 8:30 PM</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Portfolio</span>
+      <h2 class="section-title">The <em>Gallery</em></h2>
+      <p class="section-sub">A room built to be photographed — click any frame for a closer look.</p>
+    </div>
+
+    <div class="gallery reveal" id="galleryGrid">
+      <div class="gallery-item" data-full="https://picsum.photos/seed/skyline-g1/1200/1500"><img src="https://picsum.photos/seed/skyline-g1/500/620" alt="Rooftop bar counter with brass fittings at night" loading="lazy"><div class="gallery-overlay"><span>The Bar</span></div></div>
+      <div class="gallery-item" data-full="https://picsum.photos/seed/skyline-g2/1200/900"><img src="https://picsum.photos/seed/skyline-g2/500/380" alt="City skyline view from the rooftop terrace" loading="lazy"><div class="gallery-overlay"><span>The View</span></div></div>
+      <div class="gallery-item" data-full="https://picsum.photos/seed/skyline-g3/1200/1600"><img src="https://picsum.photos/seed/skyline-g3/500/660" alt="Guests seated at a candlelit rooftop table" loading="lazy"><div class="gallery-overlay"><span>Dining</span></div></div>
+      <div class="gallery-item" data-full="https://picsum.photos/seed/skyline-g4/1200/1000"><img src="https://picsum.photos/seed/skyline-g4/500/420" alt="DJ performing at a rooftop night event" loading="lazy"><div class="gallery-overlay"><span>Live Nights</span></div></div>
+      <div class="gallery-item" data-full="https://picsum.photos/seed/skyline-g5/1200/1400"><img src="https://picsum.photos/seed/skyline-g5/500/580" alt="Close up of a signature cocktail with garnish" loading="lazy"><div class="gallery-overlay"><span>The Pour</span></div></div>
+      <div class="gallery-item" data-full="https://picsum.photos/seed/skyline-g6/1200/900"><img src="https://picsum.photos/seed/skyline-g6/500/380" alt="Friends toasting drinks at sunset on the rooftop" loading="lazy"><div class="gallery-overlay"><span>Golden Hour</span></div></div>
+      <div class="gallery-item" data-full="https://picsum.photos/seed/skyline-g7/1200/1500"><img src="https://picsum.photos/seed/skyline-g7/500/620" alt="Plated fine dining dish on the rooftop table" loading="lazy"><div class="gallery-overlay"><span>The Pass</span></div></div>
+      <div class="gallery-item" data-full="https://picsum.photos/seed/skyline-g8/1200/1000"><img src="https://picsum.photos/seed/skyline-g8/500/420" alt="Rooftop lounge seating area lit at night" loading="lazy"><div class="gallery-overlay"><span>The Lounge</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close image">✕</button>
+  <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+  <img src="" alt="" id="lightboxImg">
+  <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">›</button>
+</div>
+
+<!-- TESTIMONIALS -->
+<section class="section section-bg-raised">
+  <div class="container">
+    <div class="section-head reveal" style="text-align:center; align-items:center;">
+      <span class="eyebrow">Word On The Roof</span>
+      <h2 class="section-title">What Guests <em>Say</em></h2>
+    </div>
+
+    <div class="testi-track-wrap reveal">
+      <div class="testi-track" id="testiTrack">
+        <div class="testi-card">
+          <div class="testi-avatar"><img src="https://i.pravatar.cc/120?img=32" alt="" loading="lazy"></div>
+          <div>
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">The view alone is worth the visit — the Ember &amp; Oak made it unforgettable. Best rooftop in the city, full stop.</p>
+            <div class="testi-name">Aarav Mehta</div>
+            <div class="testi-role">Food &amp; Travel Writer</div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-avatar"><img src="https://i.pravatar.cc/120?img=47" alt="" loading="lazy"></div>
+          <div>
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">Booked a table for an anniversary — the staff quietly upgraded us to the edge seating without being asked. That's service.</p>
+            <div class="testi-name">Isha Kapoor</div>
+            <div class="testi-role">Regular Guest</div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-avatar"><img src="https://i.pravatar.cc/120?img=15" alt="" loading="lazy"></div>
+          <div>
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">Jazz night on the roof with the tomahawk for two — this is as good as rooftop dining gets anywhere in the world.</p>
+            <div class="testi-name">Rohan Shah</div>
+            <div class="testi-role">Chef &amp; Restaurateur</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-controls" id="testiControls"></div>
+  </div>
+</section>
+
+<!-- RESERVATIONS -->
+<section class="section" id="reservations">
+  <div class="container reserve">
+    <div class="reserve-info reveal">
+      <span class="eyebrow">Book A Table</span>
+      <h2 class="section-title">Reserve Your <em>Evening</em></h2>
+      <p class="section-sub">Tables are held for 15 minutes past reservation time. Rooftop is weather-covered and open year-round.</p>
+      <ul class="reserve-list">
+        <li>🕗 <span><b>Hours:</b> Tue–Sun, 5:00 PM – 1:00 AM</span></li>
+        <li>👗 <span><b>Dress Code:</b> Smart, elevated casual</span></li>
+        <li>👥 <span><b>Groups:</b> 8+ guests, call ahead for the private cabana</span></li>
+      </ul>
+    </div>
+
+    <form class="form-card reveal" id="reserveForm" novalidate>
+      <div class="form-grid">
+        <div class="field">
+          <input type="text" id="rName" name="name" placeholder=" " required autocomplete="name">
+          <label for="rName">Full Name</label>
+        </div>
+        <div class="field half">
+          <select id="rGuests" name="guests" required>
+            <option value="" disabled selected hidden></option>
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3–4 Guests</option>
+            <option>5–7 Guests</option>
+            <option>8+ Guests</option>
+          </select>
+          <label for="rGuests">Guests</label>
+        </div>
+        <div class="field half">
+          <input type="tel" id="rPhone" name="phone" placeholder=" " required autocomplete="tel">
+          <label for="rPhone">Phone</label>
+        </div>
+        <div class="field half">
+          <input type="date" id="rDate" name="date" placeholder=" " required>
+          <label for="rDate">Date</label>
+        </div>
+        <div class="field half">
+          <input type="time" id="rTime" name="time" placeholder=" " required>
+          <label for="rTime">Time</label>
+        </div>
+        <div class="field">
+          <textarea id="rNote" name="note" placeholder=" "></textarea>
+          <label for="rNote">Special Request</label>
+        </div>
+        <p class="form-note" id="formNote">We'll confirm by phone within 2 hours.</p>
+        <div class="form-success" id="formSuccess">✓ Request received — we'll call to confirm shortly.</div>
+      </div>
+      <button type="submit" class="btn btn-gold btn-block magnetic" style="margin-top:1.4rem;">Confirm Reservation</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER / CONTACT -->
+<footer class="footer" id="contact">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">SKY<em>LINE</em></div>
+        <p>Level 42, Horizon Tower. The city's highest rooftop lounge, open every evening since 2011.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="https://wa.me/155501420000" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <ul>
+          <li>Tue – Thu · 5PM – 12AM</li>
+          <li>Fri – Sat · 5PM – 2AM</li>
+          <li>Sunday · 5PM – 11PM</li>
+          <li>Monday · Closed</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Location</h4>
+        <ul>
+          <li><address>1 Horizon Tower, Level 42<br>Metropolis Central</address></li>
+          <li><a href="https://maps.google.com" target="_blank" rel="noopener">Open in Google Maps ↗</a></li>
+          <li><a href="mailto:host@skylinelounge.example">host@skylinelounge.example</a></li>
+          <li><a href="tel:+15550142000">+1 (555) 014-2000</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Stay In The Loop</h4>
+        <p style="font-size:.85rem;color:var(--ink-dim)">New menus, guest DJs and private events — straight to your inbox.</p>
+        <form class="newsletter" id="newsletterForm">
+          <input type="email" placeholder="Email address" required aria-label="Email address">
+          <button type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 SKYLINE Rooftop Lounge &amp; Bar. All rights reserved.</span>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
